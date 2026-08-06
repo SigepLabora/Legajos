@@ -1,0 +1,32 @@
+#tbl thead th {
+    text-align: left;
+    vertical-align: middle;
+}
+
+#tbl thead th:nth-child(4) {
+    text-align: center;
+}
+
+#tbl tbody td:nth-child(1) {
+    min-width: 20px;
+    max-width: 20px;
+    text-align: center;
+}
+
+#tbl tbody td:nth-child(2) {
+    min-width: 20px;
+    max-width: 20px;
+    text-align: center;
+}
+
+#tbl tbody td:nth-child(3) {
+    min-width: 20px;
+    max-width: 20px;
+    text-align: center;
+}
+
+#tbl tbody td:nth-child(4) {
+    min-width: 35px;
+    max-width: 35px;
+    text-align: center;
+}

@@ -1,0 +1,78 @@
+#contenedor {
+    max-width: 1350px;
+    margin: auto;
+}
+
+#tblInterfaz {
+    margin-top: 20px;
+}
+
+#tblInterfaz thead td {
+    text-align: center;
+    vertical-align: middle;
+    font-weight: bold;
+}
+
+#tblInterfaz tbody td{
+    text-align: left;
+    vertical-align: middle;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#tblInterfaz td:nth-child(1) {
+    min-width: 40px;
+    max-width: 40px;
+    text-align: center;
+}
+
+#tblInterfaz td:nth-child(2) {
+    min-width: 50px;
+    max-width: 50px;
+    text-align: center;
+}
+
+#tblInterfaz td:nth-child(3) {
+    min-width: 145px;
+    max-width: 145px;
+}
+
+#tblInterfaz td:nth-child(4) {
+    min-width: 235px;
+    max-width: 235px;
+}
+
+#tblInterfaz td:nth-child(5) {
+    min-width: 220px;
+    max-width: 220px;
+}
+
+#tblInterfaz td:nth-child(6) {
+    padding-left: 15px;
+    min-width: 235px;
+    max-width: 235px;
+}
+
+#tblInterfaz td:nth-child(7) {
+    width: 64px;
+    max-width: 64px;
+    text-align: center;
+}
+
+#tblInterfaz td:nth-child(8) {
+    min-width: 125px;
+    max-width: 125px;
+    text-align: center;
+}
+
+#tblInterfaz td:nth-child(9),
+#tblInterfaz td:nth-child(10) {
+    min-width: 90px;
+    max-width: 90px;
+    text-align: center;
+}
+
+#lblTipo, #lblSeccion, #lblContenido {
+    width: 145px;
+}

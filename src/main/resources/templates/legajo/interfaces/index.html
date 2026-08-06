@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Interfaces de Legajos</title>
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+    <link rel="stylesheet" th:href="@{/css/legajo/interfaces/estilos.css}">
+    <link rel="stylesheet" th:href="@{/css/font-awesome.min.css}">
+</head>
+<body>
+<div th:replace="~{navegacion/navbar}"></div>
+
+<div id="contenedor" class="container-fluid">
+    <div class="row">
+        <h1 class="centrar">Interfaces de Legajos</h1>
+    </div>
+
+    <form>
+        <div class="row">
+            <div class="col-12">
+                <div class="table-responsive">
+                    <button id="btnNuevo" class="btn btn-success">Nuevo</button>
+                    <table class="table table-sm" id="tblInterfaz">
+                        <thead>
+                        <tr style="color: white; background: rgb(0, 53, 93);">
+                            <td>#</td>
+                            <td></td>
+                            <td>Tipo de Legajo</td>
+                            <td>Sección</td>
+                            <td>Contenido</td>
+                            <td>Interface</td>
+                            <td>Acción</td>
+                            <td>Estado<br>Migración</td>
+                            <td>Inicio<br>Migración</td>
+                            <td>Fin<br>Migración</td>
+                        </tr>
+                        </thead>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div th:replace="~{legajo/interfaces/modal/modal_guardado :: contenido}"></div>
+
+<script type="module" th:src="@{/js/legajo/interfaces/script.js}"></script>
+</body>

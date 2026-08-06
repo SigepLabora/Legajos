@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<body>
+<div th:fragment="contenido">
+    <div class="modal modal-xl fade" id="modal-tipo"
+         data-bs-keyboard="false" tabindex="-1"
+         data-bs-backdrop="static"
+         aria-labelledby="modal-legajo-label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+             style="max-width: 350px;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div style="width: 690px;">
+                        <h1 class="modal-title fs-5 centrar">Tipo Legajo</h1>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <table>
+                                <tbody>
+                                <tr>
+                                    <td><label style="width: 95px;">Descripción:</label></td>
+                                    <td><input id="txtTipoDescripcion" type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Abreviatura:</label></td>
+                                    <td><input id="txtTipoAbreviatura" type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Estado:</label></td>
+                                    <td>
+                                        <select id="cboTipoEstado">
+                                            <option>Vigente</option>
+                                            <option>No Vigente</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2">
+                                        <div style="height: 20px;">
+                                            <input id="txtId" type="hidden">
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" class="centrar">
+                                        <button id="btnTipo" class="btn btn-success">Guardar</button>
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

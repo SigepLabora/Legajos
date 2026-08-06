@@ -1,0 +1,18 @@
+services:
+  sigep-web:
+    image: sigep-web
+    container_name: sigep-web
+    ports:
+      - "9091:8080"
+    volumes:
+      - D:/CARPETA_DE_INFORMACION_SIGEP:/mnt/compartida/CARPETA_DE_INFORMACION_SIGEP
+    environment:
+        PUERTO: 8080
+        DOCUMENTOS_CARPETA: CARPETA_DE_INFORMACION_SIGEP
+        DOCUMENTOS_IP: mnt/compartida
+        BD_URL: jdbc:oracle:thin:@host.docker.internal:1521:Labora
+        BD_DRIVER: oracle.jdbc.OracleDriver
+        BD_USUARIO: sigep
+        BD_CLAVE: laboraco
+
+      git remote add origin2 https://github.com/SigepLabora/Legajos.git

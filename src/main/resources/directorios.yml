@@ -1,0 +1,51 @@
+directorios:
+  local:
+    base: C:\\Sigep
+  servidor:
+    ip: ${DOCUMENTOS_IP}
+    base: ${DOCUMENTOS_CARPETA}
+  documentos:
+    base: documentos
+    plantillas:
+      base: Plantillas_doc
+  empleado:
+    base: Empleado
+    documentos:
+      base: documentos
+      academicos:
+        base: Academicos
+        formacionBasica: Formacion Basica
+        formacionSuperior: Formacion Superior
+        formacionPosgrado: Formacion Posgrado
+      asistencia:
+        base: Asistencia
+        descansosMedicos: Descansos Medicos
+        licencias: Licencias
+        vacaciones: Vacaciones
+      conocimientos:
+        base: Conocimientos
+        especializados: Especializados
+        idiomas: Idiomas
+        ofimatica: Ofimatica
+        tecnicos: Tecnicos
+      experiencias:
+        base: Experiencias
+      familiares:
+        base: Familiares
+        deceso: Deceso
+        incapacidad: Incapacidad
+        identidad: Identidad
+      laborales:
+        base: Laborales
+        bajas: Bajas
+        contratos: Contratos
+        movimientos: Movimientos
+        renovaciones: Renovaciones
+      personales:
+        base: Personales
+        incapacidad: Incapacidad
+    legajos:
+      base: Legajos
+  fotoPredeterminada: default.jpg
+  fotos: fotos
+  preferencias: user.properties

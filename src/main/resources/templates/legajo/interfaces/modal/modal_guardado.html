@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<body>
+<div th:fragment="contenido">
+    <div class="modal modal-xl fade" id="modal-guardado"
+         data-bs-keyboard="false" tabindex="-1"
+         aria-labelledby="modal-legajo-label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+             style="max-width: 625px;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div style="width: 690px;">
+                        <h1 id="modal-legajo-label" class="modal-title fs-5 centrar">Interfaz</h1>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid">
+                        <div class="row" style="padding-left: 0px !important;">
+                            <div class="col-sm-12" style="font-size: 14px;">
+                                <table>
+                                    <thead>
+                                    <tr>
+                                        <td id="lblTipo">Tipo del Legajo:</td>
+                                        <td>
+                                            <select id="cboTipo" style="width: 400px;"></select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td id="lblSeccion">Sección del Legajo:</td>
+                                        <td>
+                                            <select id="cboSeccion" style="width: 400px;">
+                                                <option>Desempeño y Desplazamientos</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td id="lblContenido">Contenido del Legajo:</td>
+                                        <td>
+                                            <select id="cboContenido" style="width: 400px;">
+                                                <option>Talleres, congresos, convenciones, seminarios, conferencias</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td id="lblInterfaz">Interfaz:</td>
+                                        <td>
+                                            <select id="cboInterfaz" style="width: 400px;">
+                                                <option>Formación Posgrado</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="2">
+                                            <div style="text-align: center; margin-top: 20px;">
+                                                <button id="btnGuardar" type="button"
+                                                        class="btn btn-success">Guardar
+                                                </button>
+                                                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Volver</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    </thead>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

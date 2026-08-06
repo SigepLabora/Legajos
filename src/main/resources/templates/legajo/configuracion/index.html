@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Configuración de Legajos</title>
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+    <link rel="stylesheet" th:href="@{/css/legajo/configuracion/estilos.css}">
+    <link rel="stylesheet" th:href="@{/css/font-awesome.min.css}">
+</head>
+<body>
+<div th:replace="~{navegacion/navbar}"></div>
+
+<div class="container-fluid" style="max-width: 1366px;">
+    <div class="row">
+        <h1 class="centrar">Organización y Mantenimiento de Legajos</h1>
+    </div>
+
+    <form id="formulario-legajo">
+        <div class="row" id="seccion-tabla">
+            <div class="table-container">
+                <input id="btnNuevoTipo" type="button" class="btn btn-success" value="Nuevo">
+                <table class="table table-sm" id="tbl">
+                    <thead>
+                    <tr>
+                        <th scope="col"></th>
+                        <th scope="col"></th>
+                        <th scope="col"></th>
+                        <th scope="col">#</th>
+                        <th scope="col"></th>
+                        <th scope="col">Descripción</th>
+                        <th scope="col">Abreviatura</th>
+                    </tr>
+                    </thead>
+                </table>
+
+                <nav id="nav-paginado" aria-label="Navegador de Páginas">
+                </nav>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div th:replace="~{legajo/configuracion/modal/modal_tipo :: contenido}"></div>
+<div th:replace="~{legajo/configuracion/modal/modal_seccion :: contenido}"></div>
+<div th:replace="~{legajo/configuracion/modal/modal_contenido :: contenido}"></div>
+
+<script type="module" th:src="@{/js/legajo/configuracion/script.js}"></script>
+
+</body>
+</html>

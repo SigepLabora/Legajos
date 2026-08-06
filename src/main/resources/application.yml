@@ -1,0 +1,54 @@
+server:
+  #port: ${PUERTO}
+  port=${PUERTO:8080}:
+  servlet:
+    session:
+      timeout: 10m
+rutas:
+  base: ${DOCUMENTOS_CARPETA}
+  ip: ${DOCUMENTOS_IP}
+
+spring:
+  application:
+    name: sigep-web
+  config:
+    import: classpath:directorios.yml
+  datasource:
+   # url: ${BD_URL}
+   #driver-class-name: ${BD_DRIVER}
+   #username: ${BD_USUARIO}
+   # password: ${BD_CLAVE}
+   
+   url: ${BD_URL:jdbc:oracle:thin:@localhost:1521:sigep}
+   driver-class-name: ${BD_DRIVER:oracle.jdbc.OracleDriver}
+   username: ${BD_USUARIO:USU_LOCAL}
+   password: ${BD_CLAVE:laboraco}
+    
+  jpa:
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    open-in-view: false
+    jackson:
+      serialization:
+        FAIL_ON_EMPTY_BEANS: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        highlight_sql: true
+        use_sql_comments: false
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+logging:
+  level:
+    com.labora.group.sigep.advanced: ${LOG_LEVEL:INFO}
+    org:
+      root: ${LOG_LEVEL_ROOT:OFF}
+      springframework: ${LOG_LEVEL_SPRING:OFF}
+      hibernate:
+        type.descriptor.sql: ${LOG_LEVEL_DESCRIPTOR_SQL:INFO}
+        SQL: ${LOG_LEVEL_SQL:INFO}

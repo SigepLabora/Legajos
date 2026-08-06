@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<body>
+<div th:fragment="contenido">
+    <div class="modal modal-xl fade" id="modal-seccion"
+         data-bs-keyboard="false" tabindex="-1"
+         data-bs-backdrop="static"
+         aria-labelledby="modal-legajo-label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+             style="max-width: 380px;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div style="width: 690px;">
+                        <h1 class="modal-title fs-5 centrar">Sección Legajo</h1>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <table>
+                                <tbody>
+                                <tr>
+                                    <td><label style="width: 95px;">Descripción:</label></td>
+                                    <td><input id="txtSeccionDescripcion" type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Abreviatura:</label></td>
+                                    <td><input id="txtSeccionAbreviatura" type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <label style="margin-right: 15px;">
+                                            Observaciones:
+                                        </label>
+                                    </td>
+                                    <td><textarea id="txtSeccionObservaciones" style="width: 189px;"></textarea></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Numeración:</label></td>
+                                    <td><input id="txtSeccionNumeracion" type="number"></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Estado:</label></td>
+                                    <td>
+                                        <select id="cboSeccionEstado">
+                                            <option>Vigente</option>
+                                            <option>No Vigente</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" class="centrar">
+                                        <button id="btnSeccion" class="btn btn-success">Guardar</button>
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

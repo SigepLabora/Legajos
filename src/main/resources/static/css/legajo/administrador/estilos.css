@@ -1,0 +1,132 @@
+.indice-legajo {
+    border: 1px solid black;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 5px;
+    margin-bottom: 2px;
+    cursor: pointer;
+}
+
+.indice-legajo:nth-child(8n+1) {
+    background: rgb(255, 254, 210);
+}
+
+.indice-legajo:nth-child(8n+2) {
+    background: rgb(228, 242, 203);
+}
+
+.indice-legajo:nth-child(8n+3) {
+    background: rgb(214, 233, 244);
+}
+
+.indice-legajo:nth-child(8n+4) {
+    background: rgb(241, 219, 245);
+}
+
+.indice-legajo:nth-child(8n+5) {
+    background: rgb(244, 244, 186);
+}
+
+.indice-legajo:nth-child(8n+6) {
+    background: rgb(207, 255, 202);
+}
+
+.indice-legajo:nth-child(8n+7) {
+    background: rgb(218, 255, 246);
+}
+
+.indice-legajo:nth-child(8n+8) {
+    background: rgb(169, 230, 236);
+}
+
+.indice-legajo label:nth-child(1) {
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.indice-legajo label:nth-child(2) {
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+#subpanel-datos-personales tr:first-child {
+    display: block;
+    padding: 0;
+    height: 79px !important;
+    margin-top: -70px;
+}
+
+#subpanel-datos-personales tr:not(:first-child) {
+    display: block;
+    padding: 0;
+    height: 20px !important;
+}
+
+#subpanel-datos-personales td.titulo {
+    min-width: 140px;
+    max-width: 140px;
+    font-weight: bold;
+}
+
+.panel:nth-child(odd) {
+    border: 1px solid darkgray;
+    padding: 10px 15px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom: none;
+}
+
+.panel:nth-child(even) {
+    border: 1px solid darkgray;
+    padding: 10px 15px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+@media (min-width: 1360px) {
+    .col-xxl-5 {
+        flex: 0 0 auto;
+        width: 50% !important;
+        max-width: 653px !important;
+    }
+
+    .col-xxl-6 {
+        flex: 0 0 auto;
+        width: 42% !important;
+        min-width: 562px !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    .col-xxl-5 {
+        width: 49% !important;
+    }
+
+    .col-xxl-6 {
+        width: 43% !important;
+    }
+}
+
+@media (min-width: 1490px) {
+    .col-xxl-5 {
+        width: 45% !important;
+    }
+
+    .col-xxl-6 {
+        width: 46.8% !important;
+    }
+}
+
+@media (min-width: 1530px) {
+    .col-xxl-6 {
+        width: 48% !important;
+    }
+}
+
+@media (min-width: 1602px) {
+    .col-xxl-6 {
+        width: 50% !important;
+        max-width: 100% !important;
+    }
+}

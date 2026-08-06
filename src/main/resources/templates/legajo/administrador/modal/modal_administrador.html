@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<body>
+<div th:fragment="contenido">
+    <div class="modal modal-xl fade" id="modal-legajo"
+         data-bs-keyboard="false" tabindex="-1"
+         aria-labelledby="modal-legajo-label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-dialog-99-percent">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div style="width: 690px;">
+                        <h1 id="modal-legajo-label" class="modal-title fs-5 centrar">Legajo Personal</h1>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid">
+                        <div id="contenedor-de-paneles" class="row" style="padding: 0px !important;">
+                            <div id="panel-datos" class="col-12 col-sm-6 col-xxl-5">
+                                <div class="row">
+                                    <div id="subpanel-datos-personales" class="col-sm-12" style="font-size: 14px;">
+                                        <table>
+                                            <tbody>
+                                            <tr>
+                                                <td class="titulo">
+                                                    <label>
+                                                        Nombre completo:
+                                                    </label>
+                                                </td>
+                                                <td>
+                                                    <label id="nombres" class="nowrap medio"
+                                                           style="width: 315px; max-width: 315px;"></label>
+                                                </td>
+                                                <td rowspan="5">
+                                                    <div id="contenedor-foto-empleado">
+                                                        <img id="foto-empleado" src="" alt="Foto del Empleado"
+                                                             style="width: 138px; height: 138px; margin-left: 20px;
+                                                             position: relative; top: 65px;
+                                                             border: 1px solid black; border-radius: 144px;">
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="titulo">
+                                                    <label>DNI:</label>
+                                                </td>
+                                                <td>
+                                                    <label id="dni" class="nowrap medio"></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="titulo" colspan="2">
+                                                    <label>Periodo Laboral:</label>
+                                                </td>
+                                                <td>
+                                                    <select id="periodo-laboral" style="max-width: 325px;
+                                                        max-height: 21px; margin-top: 1px;">
+                                                    </select>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="titulo">
+                                                    <label>Tipo de Ingreso:</label>
+                                                </td>
+                                                <td>
+                                                    <label id="tipo-de-ingreso" class="nowrap medio"></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="titulo">
+                                                    <label>Cargo:</label>
+                                                </td>
+                                                <td>
+                                                    <label id="cargo" class="nowrap medio" style="max-width: 390px;"></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="titulo">
+                                                    <label>Régimen Laboral:</label>
+                                                </td>
+                                                <td>
+                                                    <label id="regimen-laboral" class="nowrap medio"
+                                                           style="max-width: 285px;"></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="titulo" colspan="2">
+                                                    <label>Dependencia:</label>
+                                                </td>
+                                                <td>
+                                                    <label id="dependencia" class="nowrap medio"
+                                                           style="max-width: 285px;"></label>
+                                                </td>
+                                            </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div id="subpanel-titulo" class="col-sm-12 centrar" style="margin-top: 10px;">
+                                        <h2 id="seccion-titulo" style="margin-bottom: -2px;"></h2>
+                                        <h5 id="seccion-observaciones"></h5>
+                                    </div>
+
+                                    <div id="subpanel-secciones" class="col-sm-12"
+                                         style="padding-left: 5px !important; max-height: 516px; overflow-y: auto;">
+                                        <div>
+                                            <table>
+                                                <thead style="background: lightblue;">
+                                                <tr>
+                                                    <th style="min-width: 40px; max-width: 40px;"></th>
+                                                    <th style="min-width: 53px; max-width: 53px;"></th>
+                                                    <th style="min-width: 280px; max-width: 280px;">Detalle de las
+                                                        secciones
+                                                    </th>
+                                                    <th style="min-width: 80px; max-width: 80px;">
+                                                        <label style="margin-right: 10px;" class="centrar">
+                                                            Fecha Creación
+                                                        </label>
+                                                    </th>
+                                                    <th style="min-width: 105px; max-width: 105px;">
+                                                        <label class="centrar">
+                                                            Tipo de Documento
+                                                        </label>
+                                                    </th>
+                                                    <th style="min-width: 80px; max-width: 80px;">
+                                                        <label class="centrar">
+                                                            Última Edición
+                                                        </label>
+                                                    </th>
+                                                </tr>
+                                                </thead>
+                                                <tbody id="contenido-por-seccion">
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="panel-indices" class="col-4 col-sm-1"
+                                 style="font-size: 12px; padding: 0px; max-height: 805px; overflow-y: auto;">
+                            </div>
+
+                            <div id="panel-visor-pdf" class="col-12 col-sm-5 col-xxl-6">
+                                <embed id="visor-pdf" type="application/pdf"
+                                       class="w-100" style="height: 100%; margin-right: 0px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
