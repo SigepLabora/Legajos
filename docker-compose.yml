@@ -14,5 +14,3 @@ services:
         BD_DRIVER: oracle.jdbc.OracleDriver
         BD_USUARIO: sigep
         BD_CLAVE: laboraco
-
-      git remote add origin2 https://github.com/SigepLabora/Legajos.git
